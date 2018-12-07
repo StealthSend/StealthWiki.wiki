@@ -1,1 +1,0 @@
-This is a tester for the new sidebar.
