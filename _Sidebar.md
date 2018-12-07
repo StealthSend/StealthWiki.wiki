@@ -1,3 +1,5 @@
+[Welcome to StealthWiki](https://github.com/StealthSend/StealthWiki/wiki/Welcome-to-StealthWiki)
+
 **UPDATES**
 * [Daemon Client on Ubuntu 16.0.4](https://github.com/StealthSend/StealthWiki/wiki)
 
