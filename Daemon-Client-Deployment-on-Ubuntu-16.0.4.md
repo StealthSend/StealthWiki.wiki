@@ -1,5 +1,3 @@
-## Daemon Client Deployment on Ubuntu 16.0.4
-
 These instructions show how to build and deploy the XST client on Ubuntu 16.0.4. The recommended way to synchronize the client is through bootstrap. It is possible to sync much more quickly using a snapshot. Those instructions are elsewhere.
 
 ### Build the Daemon
