@@ -1,1 +1,1 @@
-Keep up to speed on Stealth | **Twitter** @stealthsend | **Telegram** t.me/stealthsend | **Reddit** r/stealthsend | **Web** Stealth.org
+Keep up to speed on Stealth | **[Twitter](https://twitter.com/stealthsend)** | **[Telegram](t.me/stealthsend)** | **[Reddit](https://www.reddit.com/r/StealthSend/)** | **[Stealth.org](https://stealth.org/)**
