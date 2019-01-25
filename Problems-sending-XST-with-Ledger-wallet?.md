@@ -2,8 +2,8 @@ Some users have had issues sending XST from their Ledger wallet. Although Stealt
 
 Here is what we did:
 
-* (1) Update to latest ledger live
-* (2) Erase all apps on ledger
+* (1) Update to latest Ledger Live
+* (2) Erase all apps on Ledger
 * (3) Install Bitcoin app
 * (4) Install Ethereum app
 * (5) Install XST app
